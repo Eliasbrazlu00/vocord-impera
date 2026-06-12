@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Editores
+.vscode/
+.idea/
+
+# Artefatos que NÃO devem ir pro repo (são gerados na máquina de cada um)
+node_modules/
+dist/
+*.log
+
+# O Vencord e os dados do Vocord ficam fora do repo (instalados pelo install.sh)
+Vencord/
